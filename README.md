@@ -25,3 +25,8 @@ Built from VRChat's [template-package-listing](https://github.com/vrchat-communi
 - Pages source must be set to **GitHub Actions** (Settings > Pages).
 
 The page follows the standard VCC listing layout (listing name, description, listing URL with Add to VCC and Copy, a short "how to add" help, and a searchable package table) in the [akasammythepuppy.me](https://akasammythepuppy.me) colours: warm near-black, cream and gold. It is plain HTML/CSS with no UI library; see `Website/styles.css`. `Website/index.html` is a Scriban template that package-list-action fills with every package at build time, so the package rows are in the served HTML. `Website/app.js` only adds the one-click VCC link, the copy button and search.
+
+
+## Licensing status
+
+The listing is based on `vrchat-community/template-package-listing`. The upstream template repository did not contain a root license file when reviewed on December 3, 2026, and this repository therefore does not add a blanket license for template-derived files. Package archives, package metadata, branding, and other third-party materials remain governed by their respective owners' terms. Obtain the relevant upstream permissions before reusing or redistributing template-derived material.
